@@ -1,0 +1,67 @@
+{
+  "name": "@runapi.ai/nemotron-mcp",
+  "version": "0.1.1",
+  "description": "RunAPI Nemotron MCP server for audio transcription: create tasks, poll results, and check pricing across 1 model from Claude Code, Codex, Cursor, and VS Code.",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "bin": {
+    "nemotron-mcp": "dist/bin/nemotron-mcp.js"
+  },
+  "files": [
+    "dist",
+    "data/contract.json",
+    "examples",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "prepack": "npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "runapi",
+    "runapi-ai",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agents",
+    "claude-code",
+    "cursor",
+    "vscode",
+    "nemotron",
+    "nemotron-mcp",
+    "nemotron-api",
+    "speech-to-text"
+  ],
+  "author": "RunAPI",
+  "license": "Apache-2.0",
+  "homepage": "https://runapi.ai/models/nemotron",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/runapi-ai/nemotron-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/runapi-ai/nemotron-mcp/issues"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@runapi.ai/mcp-core": "0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "io.github.runapi-builder/nemotron-mcp"
+}

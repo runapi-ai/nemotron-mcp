@@ -1,0 +1,80 @@
+{
+  "catalog_models": [
+    "nemotron-3.5-transcribe"
+  ],
+  "actions": {
+    "nemotron/speech-to-text": {
+      "model": "Nemotron",
+      "endpoint": "speech_to_text",
+      "task_type": "asynchronous",
+      "models": [
+        "nemotron-3.5-transcribe"
+      ],
+      "fields_by_model": {
+        "nemotron-3.5-transcribe": {
+          "source_audio_url": {
+            "type": "string",
+            "required": true,
+            "description": "Directly downloadable audio or video URL, up to 60 minutes and 200 MB."
+          },
+          "model": {
+            "type": "string",
+            "required": true,
+            "description": "Nemotron transcription model slug."
+          },
+          "timestamps": {
+            "type": "boolean",
+            "enum": [
+              true,
+              false
+            ],
+            "default": false,
+            "description": "Include word timestamps and speaker labels in the result JSON. Cannot be combined with target_language."
+          },
+          "target_language": {
+            "type": "string",
+            "enum": [
+              "en",
+              "zh",
+              "ja",
+              "ko",
+              "fr",
+              "de",
+              "es",
+              "pt",
+              "it",
+              "ru",
+              "nl",
+              "pl",
+              "cs",
+              "sk",
+              "hi",
+              "bg",
+              "hr",
+              "da",
+              "et",
+              "fi",
+              "hu",
+              "lv",
+              "lt",
+              "ro",
+              "sl",
+              "sv",
+              "th",
+              "uk",
+              "ar",
+              "el",
+              "he",
+              "mt"
+            ],
+            "description": "Translation target language. Omit for transcription with automatic language detection; cannot be combined with timestamps set to true. Translation is supported to or from English."
+          },
+          "callback_url": {
+            "type": "string",
+            "description": "Webhook URL for async completion notifications."
+          }
+        }
+      }
+    }
+  }
+}

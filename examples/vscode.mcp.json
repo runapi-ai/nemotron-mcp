@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "nemotron": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@runapi.ai/nemotron-mcp"
+      ]
+    }
+  }
+}

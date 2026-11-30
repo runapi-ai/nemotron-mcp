@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "nemotron": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@runapi.ai/nemotron-mcp"
+      ]
+    }
+  }
+}
